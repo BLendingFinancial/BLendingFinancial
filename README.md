@@ -9,7 +9,7 @@ This account carries the name of my former company, BLending Financial. The work
 ### Work
 
 - **[crypto-signal-research](https://github.com/BLendingFinancial/crypto-signal-research)**: pre-registered tests of crypto trading signals. Most failed and were closed; one volatility forecast passed its locked holdout.
-- **[credit-notes](https://github.com/BLendingFinancial/credit-notes)**: who holds the risk between an SMB lender and its warehouse lender, in one page.
+
 - **[agent-desk-evals](https://github.com/BLendingFinancial/agent-desk-evals)**: how I ran, constrained and scored AI agents on a live crypto trading desk.
 
 ### Background
